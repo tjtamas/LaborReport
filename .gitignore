@@ -1,0 +1,12 @@
+# Visual Studio Files
+.vs/
+
+# Binaries and temporary files
+[Bb]in/
+[Oo]bj/
+
+# Project files
+*.csproj.user
+
+# Logs
+*.log
